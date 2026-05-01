@@ -4,7 +4,7 @@
       "id": 1,
       "title": "The Silent River",
       "author": "Arif Hasan",
-      "description": "A touching story of a village boy navigating love, loss, and destiny by the riverside.",
+      "description": "Set against the backdrop of a serene and mystical landscape where the water holds ancient secrets, 'The Silent River' is an emotionally charged and deeply immersive narrative. It follows the transformative journey of a young village boy as he navigates the intricate and often painful complexities of first love, the devastating weight of sudden loss, and the inevitable hands of destiny that shape his path. The story masterfully explores the profound, unspoken bond between human emotions and the natural world, illustrating how the rhythmic, ever-changing flow of the river mirrors the boy's own internal struggles and growth. Through vivid imagery, atmospheric setting, and poignant prose, Arif Hasan crafts a timeless tale of resilience, coming-of-age, and the quiet, internal strength required to face the monumental challenges that life unexpectedly throws our way. It is a beautiful meditation on how our surroundings define our spirit and how even the quietest rivers carry the heaviest stories of human endurance and hope.",
       "category": "Story",
       "available_quantity": 12,
       "image_url": "https://i.ibb.co/wN6cWHry/silent-river.jpg"
@@ -13,7 +13,7 @@
       "id": 2,
       "title": "Mastering JavaScript",
       "author": "Nusrat Jahan",
-      "description": "A complete guide to modern JavaScript, covering ES6+, async programming, and real-world projects.",
+      "description": "This definitive and comprehensive guide is meticulously designed for developers who are fully committed to deep-diving into the world of modern JavaScript and the broader MERN stack ecosystem. Starting from the foundational core of ECMAScript 2021+ syntax, this book seamlessly transitions into highly advanced topics such as complex asynchronous programming, closures, prototypes, and the intricate inner workings of the V8 engine. With a relentless focus on practical, real-world application, 'Mastering JavaScript' provides clear, step-by-step instructions for building high-performance, scalable web applications and mastering the architecture of professional projects. Whether you are currently an aspiring developer aiming to become a senior software engineer or an experienced coder looking to refine your functional programming patterns, this book offers the technical depth, performance optimization strategies, and industry best practices required to excel in today’s fiercely competitive and rapidly evolving technology landscape. It serves as a complete roadmap for anyone wanting to harness the true power of the web's most versatile language.",
       "category": "Tech",
       "available_quantity": 8,
       "image_url": "https://i.ibb.co/0ph3RqSf/mastering-java-Script.jpg"
@@ -22,16 +22,16 @@
       "id": 3,
       "title": "The Quantum World",
       "author": "Kenneth W. Ford",
-      "description": "An introduction to quantum physics and the mysteries of particles and waves.",
+      "description": "Step into the fascinating, mysterious, and often counter-intuitive realm of quantum physics with the renowned Kenneth W. Ford as your expert guide. This book offers an expansive, insightful, and accessible introduction to the profound mysteries of subatomic particles, quantum entanglement, and the strange dual nature of waves and matter. By bridging the gap between complex mathematical abstractions and conceptual understanding, Ford makes the fundamental laws of the universe accessible to readers of all backgrounds. From the historical breakthroughs of pioneers like Planck and Einstein to the cutting-edge modern experiments in particle physics and quantum computing, 'The Quantum World' delves deep into the basic building blocks of reality. It challenges your fundamental perceptions of space and time, offering a comprehensive and awe-inspiring look at the invisible quantum forces that govern everything we see, touch, and experience in the physical world. This is an essential read for anyone who has ever looked at a grain of sand and wondered about the infinite complexity hidden within the smallest scales of existence.",
       "category": "Science",
       "available_quantity": 5,
       "image_url": "https://i.ibb.co/Ldqr7KVL/the-quantum-world.jpg"
     },
     {
       "id": 4,
-      "title": "Muslim Day Planner ",
+      "title": "Muslim Day Planner",
       "author": "Sahriyar Sahed",
-      "description": "A daily planner designed to help Muslims organize their day with prayers, goals, and spiritual reflection.",
+      "description": "Designed as a holistic and intentional lifestyle tool, the 'Muslim Day Planner' is an essential daily companion for those striving to balance their professional ambitions with deep spiritual growth and consistent mindfulness. This planner goes far beyond simple time management, offering dedicated and structured modules for tracking the five daily prayers, setting intentional daily goals based on core Islamic values, and engaging in profound spiritual reflection. It provides thoughtfully organized space for daily gratitude (Shukr), systematic Quranic study notes, and positive habit tracking, ensuring that every hour of your day is spent with clear purpose and Taqwa. Sahriyar Sahed has created a practical, easy-to-follow roadmap for the modern Muslim professional or student to achieve peak productivity while maintaining a constant and meaningful connection with their faith. By integrating worldly tasks with spiritual obligations, this planner helps users cultivate a life of discipline, peace, and spiritual fulfillment amidst the chaos of a busy modern world, making every moment count for both this life and the next.",
       "category": "Story",
       "available_quantity": 10,
       "image_url": "https://i.ibb.co/CptS5w4H/muslim-day-planner.jpg"
@@ -40,7 +40,7 @@
       "id": 5,
       "title": "React in Action",
       "author": "Fahim Uddin",
-      "description": "Learn how to build scalable and dynamic web applications using React and modern tools.",
+      "description": "Unlock the full and incredible potential of modern frontend development with this hands-on, deep-dive guide into the React library and its massive, ever-expanding ecosystem. This book provides a comprehensive and detailed journey through the creation of dynamic, responsive, and highly maintainable user interfaces using industry-standard tools like Tailwind CSS, Next.js, and Redux. You will learn to architect scalable state management solutions, optimize rendering performance using the Virtual DOM, and implement advanced React patterns such as Higher-Order Components, Render Props, and Custom Hooks. Specifically focused on the practical needs of the modern MERN stack developer, 'React in Action' ensures you are fully equipped with the technical skills to build production-ready applications that deliver exceptional user experiences across all devices and platforms. From the basics of JSX to the complexities of Server Components and API integration, this book covers the entire spectrum of React development, making it an indispensable resource for anyone looking to master the art of building modern, data-driven web applications that stand out in the digital age.",
       "category": "Tech",
       "available_quantity": 7,
       "image_url": "https://i.ibb.co/XrYxYsty/react-in-action.jpg"
@@ -49,7 +49,7 @@
       "id": 6,
       "title": "Secrets of Space",
       "author": "Dr. Tanvir Islam",
-      "description": "Explore galaxies, black holes, and the unknown secrets of the universe.",
+      "description": "Embark on an extraordinary and mind-bending voyage across the vast cosmos to uncover the most profound and hidden secrets of our universe. Dr. Tanvir Islam takes readers on a breathtaking journey starting from the explosive, light-filled birth of distant galaxies and the strange, gravity-defying physics of black holes to the ongoing, high-stakes search for extraterrestrial life and dark matter. This book expertly combines the latest, cutting-edge astronomical data from global space agencies with engaging, cinematic narratives to explain the origins of stars, the complex evolution of planetary systems, and the ultimate, mysterious fate of the universe itself. Whether you are a dedicated student of astrophysics or an armchair explorer with a passion for the stars, 'Secrets of Space' provides a detailed, scientifically accurate, and awe-inspiring perspective on the vast, beautiful, and often terrifying unknown that exists far beyond our Earthly horizons. It invites you to contemplate our place in the infinity of space while revealing the incredible phenomena that occur in the silent reaches of the great cosmic dark.",
       "category": "Science",
       "available_quantity": 6,
       "image_url": "https://i.ibb.co/FqwJ75Xz/secret-of-pace.jpg"
@@ -58,7 +58,7 @@
       "id": 7,
       "title": "Broken Dreams",
       "author": "Mehedi Hasan",
-      "description": "A heartbreaking story of ambition, failure, and redemption.",
+      "description": "A raw, gritty, and deeply emotionally resonant tale that follows the turbulent journey of a fiercely ambitious individual through the exhilarating, high-stakes highs of success and the crushing, soul-shattering lows of total failure. Set within a fast-paced and unforgiving urban environment, 'Broken Dreams' examines the true, often hidden cost of blind ambition and the heavy psychological impact of losing everything you have ever worked for in an instant. Mehedi Hasan masterfully portrays the internal struggle of a soul caught painfully between societal expectations and the desperate need for personal redemption. It is a powerful, thought-provoking story that asks deep, uncomfortable questions about self-worth, identity, and the incredibly difficult process of finding a new sense of purpose in life when your original dreams have been shattered beyond any hope of repair. It serves as both a sobering cautionary tale about the fragility of success and a hopeful, inspiring reminder of the profound human capacity to rebuild from the ashes and discover strength in the midst of total devastation.",
       "category": "Story",
       "available_quantity": 9,
       "image_url": "https://i.ibb.co/hFT51PrX/broken-dreams.jpg"
@@ -67,7 +67,7 @@
       "id": 8,
       "title": "Node.js Essentials",
       "author": "Rakib Chowdhury",
-      "description": "A beginner-friendly guide to building backend applications with Node.js and Express.",
+      "description": "Master the intricate art of server-side programming with this highly practical, beginner-friendly, and comprehensive roadmap to Node.js and the powerful Express.js framework. This book covers every essential topic you need to become a proficient and confident backend developer, from understanding the event-driven architecture and non-blocking I/O to building robust, secure RESTful APIs and implementing modern JWT-based authentication. You will learn exactly how to integrate MongoDB for efficient, scalable data storage, handle real-time, two-way communication using WebSockets, and deploy your finished applications to professional cloud platforms with confidence. 'Node.js Essentials' is specifically designed to transform a frontend enthusiast into a fully capable full-stack engineer, providing the core architectural principles and coding techniques required to build the high-performance backends of tomorrow. With clear examples and project-based learning, this book ensures you understand not just how to write code, but how to design systems that can handle the demands of modern web traffic and complex data processing, making you a vital asset to any development team.",
       "category": "Tech",
       "available_quantity": 11,
       "image_url": "https://i.ibb.co/Lh11CtZC/nodejs-essentials.jpg"
@@ -76,7 +76,7 @@
       "id": 9,
       "title": "Human Anatomy Basics",
       "author": "Dr. Sharmeen Akter",
-      "description": "Understand the structure and function of the human body in a simple way.",
+      "description": "Understand the incredible, awe-inspiring complexity and biological beauty of the human body through this highly structured, accessible, and beautifully written guide to anatomy. Dr. Sharmeen Akter skillfully breaks down the various intricate physiological systems—from the foundational skeletal and muscular structures to the incredibly complex nervous and cardiovascular networks—into easy-to-digest, fascinating concepts. This book is rich with detailed, descriptive explanations that clarify not just where specific organs are located within the body, but how they function together in perfect harmony to sustain life every single second. Designed as a vital foundational resource for medical students, healthcare professionals, and curious lifelong learners, 'Human Anatomy Basics' provides the essential, high-level knowledge needed to fully appreciate the sophisticated biological mechanics of the human form. It maintains a clear, engaging, and authoritative scientific narrative that turns a difficult subject into a captivating journey of self-discovery, helping you understand the miracle of life that happens inside you every day.",
       "category": "Science",
       "available_quantity": 4,
       "image_url": "https://i.ibb.co/CKTtKYy9/human-basic-anatomy.jpg"
@@ -85,7 +85,7 @@
       "id": 10,
       "title": "Echoes of the Past",
       "author": "Imran Hossain",
-      "description": "A nostalgic journey through memories and forgotten relationships.",
+      "description": "A beautifully atmospheric, lyrical, and haunting narrative that invites readers to wander thoughtfully through the nostalgic, dusty corridors of human memory and long-forgotten relationships. 'Echoes of the Past' is a deeply meditative exploration of how our previous experiences—both the moments of pure joy and the scars of painful regret—continue to resonate powerfully within our present-day identities and choices. Imran Hossain uses exquisite, poetic prose to trace the life of a protagonist who returns to their ancestral, decaying home, only to find that every empty room and every silent street corner holds a vivid ghost of a past version of themselves. It is a profound, soul-searching study on the inevitable passage of time, the heartbreaking fragility of memory, and the bittersweet, final realization that while we can never truly return to the past, its lingering echoes are what truly define our future path and give meaning to our journey. This book is a must-read for anyone who has ever felt the weight of history in a simple object or the presence of a loved one in a familiar breeze.",
       "category": "Story",
       "available_quantity": 13,
       "image_url": "https://i.ibb.co/GSwQ2bT/echoes-of-the-past.jpg"
@@ -94,7 +94,7 @@
       "id": 11,
       "title": "Python for Beginners",
       "author": "Sabbir Rahman",
-      "description": "Start your programming journey with Python through practical examples and exercises.",
+      "description": "Kickstart your professional journey into the massive world of software engineering with this highly practical, hands-on, and incredibly encouraging guide to the Python programming language. Specifically tailored for those starting with absolutely zero prior coding experience, this book uses crystal-clear explanations and engaging real-world exercises to teach you the fundamental building blocks of logic, data structures, and automation. From writing your very first 'Hello World' to developing functional scripts and understanding the core principles of object-oriented programming (OOP), Sabbir Rahman makes the entire learning process both fun and highly rewarding. 'Python for Beginners' focuses heavily on building a solid, long-lasting problem-solving foundation, ensuring you have the confidence and technical skills necessary to pursue more advanced and lucrative topics like data science, artificial intelligence, machine learning, or complex web backend development. It is more than just a syntax guide; it is a complete training manual for thinking like a programmer and building the tools that will power the future of technology.",
       "category": "Tech",
       "available_quantity": 15,
       "image_url": "https://i.ibb.co/JwrqwWrn/python-for-beginners.jpg"
@@ -103,7 +103,7 @@
       "id": 12,
       "title": "Climate Change Explained",
       "author": "Dr. Farhana Yasmin",
-      "description": "A clear explanation of climate change, its causes, and global impact.",
+      "description": "A critical, timely, and urgently needed data-driven analysis of the global environmental crisis that is defining our century and the future of humanity. Dr. Farhana Yasmin provides a clear, uncompromising explanation of the scientific causes behind global warming—ranging from massive industrial greenhouse gas emissions to the widespread destruction of our forests—and outlines the far-reaching, devastating impact these changes have on our oceans, weather patterns, and global biodiversity. This book doesn't just present the terrifying problems; it deeply explores the innovative, science-based solutions and the massive collective actions required from governments, global industries, and everyday individuals to mitigate the ongoing damage. 'Climate Change Explained' serves as an urgent, authoritative call to action, providing a comprehensive understanding of the science involved and the necessary, non-negotiable roadmap to secure a sustainable, healthy, and livable future for the next generation. It is an essential resource for anyone who wants to understand the reality of our changing planet and learn how we can still make a meaningful difference before it's too late.",
       "category": "Science",
       "available_quantity": 6,
       "image_url": "https://i.ibb.co/PZbSQ6QK/climate-change-explained.jpg"
